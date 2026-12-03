@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conference on Algebraic K-Theory and Commutative Algebra · CUSAT · 22–23 January 2027</title>
+<meta name="description" content="Two-day conference on algebraic K-theory and commutative algebra at the Department of Mathematics, Cochin University of Science and Technology, 22–23 January 2027. Funded by ANRF, Government of India.">
+<style>
+:root{
+  --bg:#F3F6F8; --panel:#FFFFFF; --ink:#0E2233; --mute:#566A7B; --line:#D3DDE4;
+  --acc:#0B7A6B; --acc2:#B7791F; --accbg:#DDEFEB; --hero:#0E2233; --heroink:#EAF2F6;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B141C; --panel:#13212C; --ink:#E8EFF4; --mute:#93A6B5; --line:#26394A;
+    --acc:#4FD1BC; --acc2:#E4B04F; --accbg:#143632; --hero:#07101A; --heroink:#EAF2F6;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B141C; --panel:#13212C; --ink:#E8EFF4; --mute:#93A6B5; --line:#26394A;
+  --acc:#4FD1BC; --acc2:#E4B04F; --accbg:#143632; --hero:#07101A; --heroink:#EAF2F6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:17.5px;line-height:1.65}
+a{color:var(--acc);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.top{background:var(--hero);color:var(--heroink);font-family:var(--sans);font-size:.88rem}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px;gap:12px}
+#theme{font:inherit;background:none;border:1px solid #ffffff44;color:var(--heroink);border-radius:4px;padding:4px 10px;cursor:pointer}
+#theme:hover{border-color:var(--acc2)}
+.hero{background:var(--hero);color:var(--heroink);padding:36px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,1fr);gap:40px;align-items:center}
+.eyebrow{font-family:var(--sans);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);margin:0 0 14px}
+h1{font-size:clamp(2rem,4.8vw,3.3rem);line-height:1.08;margin:0 0 20px;font-weight:600;letter-spacing:-.012em}
+.meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-family:var(--sans);font-size:1rem;margin:0 0 26px}
+.meta b{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#9FB4C4;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;font-family:var(--sans)}
+.btn{display:inline-block;padding:11px 22px;border-radius:4px;font-weight:600;font-size:.98rem;text-decoration:none;border:2px solid var(--acc2);cursor:pointer;font-family:var(--sans)}
+.btn.p{background:var(--acc2);color:#10202D}
+.btn.p:hover{background:#D0922E;border-color:#D0922E}
+.btn.s{background:none;color:var(--heroink)}
+.btn.s:hover{background:#ffffff14}
+.cd{display:flex;gap:10px;margin-top:26px;font-family:var(--sans)}
+.cd div{min-width:64px;padding:8px 6px;border:1px solid #ffffff30;border-radius:4px;text-align:center}
+.cd b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums;line-height:1.1}
+.cd span{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#9FB4C4}
+.diag{width:100%;max-width:340px;justify-self:center;color:var(--heroink)}
+.diag path{stroke-dasharray:140;stroke-dashoffset:140;animation:draw 1.6s ease forwards}
+.diag path:nth-of-type(2){animation-delay:.3s}.diag path:nth-of-type(3){animation-delay:.6s}.diag path:nth-of-type(4){animation-delay:.9s}.diag path:nth-of-type(5){animation-delay:1.2s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.diag text{font-family:var(--serif);font-style:italic;font-size:19px;fill:currentColor}
+.fund{background:var(--panel);border-bottom:1px solid var(--line);font-family:var(--sans)}
+.fund .wrap{display:flex;align-items:center;gap:22px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.fund small{color:var(--mute);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.logo{display:flex;align-items:center;gap:12px;min-height:56px}
+.logo img{height:56px;width:auto;display:block;background:#fff;padding:4px;border-radius:4px}
+.badge{display:flex;flex-direction:column;border:2px solid var(--acc);border-radius:4px;padding:6px 14px;line-height:1.2}
+.badge b{font-size:1.4rem;letter-spacing:.06em;color:var(--acc)}
+.badge span{font-size:.72rem;color:var(--mute)}
+.fund p{margin:0;font-size:.92rem;color:var(--mute);max-width:46ch}
+.tabs{margin-top:36px}
+[role=tablist]{display:flex;gap:2px;border-bottom:2px solid var(--line);overflow-x:auto;font-family:var(--sans)}
+[role=tab]{font:inherit;font-size:.98rem;font-weight:600;color:var(--mute);background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:12px 18px;cursor:pointer;white-space:nowrap}
+[role=tab]:hover{color:var(--ink)}
+[role=tab][aria-selected=true]{color:var(--acc);border-bottom-color:var(--acc)}
+[role=tabpanel]{padding:30px 0 70px}
+[role=tabpanel][hidden]{display:none}
+h2{font-size:1.6rem;margin:0 0 16px;font-weight:600}
+p{margin:0 0 14px;max-width:70ch}
+.muted{color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr);gap:36px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
+.card h3{margin:0 0 10px;font-family:var(--sans);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.card dl{margin:0;font-family:var(--sans);font-size:.95rem}
+.card dt{font-weight:600;margin-top:10px}
+.card dd{margin:0;color:var(--mute)}
+.themes{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px;font-family:var(--sans);font-size:.92rem}
+.themes li{background:var(--accbg);color:var(--acc);font-weight:600;padding:5px 12px;border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.sp{display:flex;gap:16px;align-items:center;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;padding:16px 18px}
+.av{flex:none;width:58px;height:58px;border-radius:50%;background:var(--accbg);color:var(--acc);display:grid;place-items:center;font-family:var(--sans);font-weight:700;font-size:1.1rem}
+.sp h3{margin:0;font-size:1.1rem;line-height:1.3}
+.sp p{margin:2px 0 0;font-family:var(--sans);font-size:.9rem;color:var(--mute)}
+.sp .tt{font-style:italic;font-family:var(--serif);font-size:.88rem;margin-top:6px}
+.soon{text-align:center;padding:48px 20px;border:2px dashed var(--line);border-radius:8px;font-family:var(--sans)}
+.soon b{display:block;font-size:1.3rem;margin-bottom:6px;font-family:var(--serif)}
+.note{font-family:var(--sans);font-size:.85rem;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-family:var(--sans);font-size:.88rem;color:var(--mute)}
+@media (max-width:820px){.hero .wrap,.two{grid-template-columns:1fr}.diag{max-width:240px}}
+@media (prefers-reduced-motion:reduce){.diag path{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <span>Department of Mathematics · Cochin University of Science and Technology</span>
+  <button id="theme" type="button" aria-label="Switch between light and dark theme">Dark mode</button>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Conference · Kochi · 22–23 January 2027</p>
+    <h1>Algebraic K-Theory and Commutative Algebra</h1>
+    <div class="meta">
+      <div><b>Dates</b>Friday 22 and Saturday 23 January 2027</div>
+      <div><b>Venue</b>Department of Mathematics, CUSAT, Kochi</div>
+    </div>
+    <div class="btns">
+      <a class="btn p" href="#register" data-reg>Register now</a>
+      <a class="btn s" href="#speakers" data-tab="speakers">Invited speakers</a>
+    </div>
+    <div class="cd" id="cd" aria-label="Time until the conference begins" aria-live="off"></div>
+  </div>
+  <svg class="diag" viewBox="0 0 320 260" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" role="img" aria-label="A commutative square of ring homomorphisms">
+    <path d="M70 52 H236"/><path d="M70 208 H236"/><path d="M52 74 V186"/><path d="M254 74 V186"/><path d="M62 70 L242 190" stroke-opacity=".45" stroke-dasharray="4 7"/>
+    <path d="M226 44 L238 52 L226 60" stroke-dasharray="none" style="animation:none;stroke-dashoffset:0"/>
+    <path d="M226 200 L238 208 L226 216" stroke-dasharray="none" style="animation:none;stroke-dashoffset:0"/>
+    <text x="44" y="56" stroke="none">A</text><text x="248" y="56" stroke="none">B</text>
+    <text x="40" y="214" stroke="none">K₀(A)</text><text x="236" y="214" stroke="none">K₀(B)</text>
+  </svg>
+</div></header>
+
+<div class="fund"><div class="wrap">
+  <small>Funded by</small>
+  <div class="logo" id="logo"><img id="logoimg" alt="Anusandhan National Research Foundation (ANRF), Government of India" height="56"></div>
+  <p>Supported by the Anusandhan National Research Foundation (ANRF), Government of India.</p>
+</div></div>
+
+<div class="wrap tabs">
+  <div role="tablist" aria-label="Conference information">
+    <button role="tab" id="t-about" aria-controls="about" aria-selected="true">About</button>
+    <button role="tab" id="t-speakers" aria-controls="speakers" aria-selected="false" tabindex="-1">Invited Speakers</button>
+    <button role="tab" id="t-organisers" aria-controls="organisers" aria-selected="false" tabindex="-1">Organisers</button>
+    <button role="tab" id="t-participants" aria-controls="participants" aria-selected="false" tabindex="-1">Participants</button>
+    <button role="tab" id="t-register" aria-controls="register" aria-selected="false" tabindex="-1">Registration</button>
+  </div>
+
+  <div role="tabpanel" id="about" aria-labelledby="t-about">
+    <div class="two">
+      <div>
+        <h2>About the conference</h2>
+        <p>This two-day conference brings together faculty members and researchers working in commutative algebra and algebraic K-theory. Six invited lectures will present recent developments, and the meeting is meant to encourage discussion and collaboration across the two areas.</p>
+        <p>The conference is hosted by the Department of Mathematics, Cochin University of Science and Technology, and funded by the Anusandhan National Research Foundation (ANRF), Government of India.</p>
+        <ul class="themes" aria-label="Areas of interest">
+          <li>Commutative algebra</li><li>Algebraic K-theory</li><li>Projective modules</li><li>Classical groups</li>
+        </ul>
+        <p class="muted">The detailed programme will be published here once it is finalised.</p>
+      </div>
+      <aside class="card">
+        <h3>At a glance</h3>
+        <dl>
+          <dt>Dates</dt><dd>22–23 January 2027</dd>
+          <dt>Venue</dt><dd>Department of Mathematics, Cochin University of Science and Technology, Kochi</dd>
+          <dt>Audience</dt><dd>Faculty and researchers in commutative algebra and algebraic K-theory</dd>
+          <dt>Invited speakers</dt><dd>Six</dd>
+          <dt>Funding</dt><dd>ANRF, Government of India</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <div role="tabpanel" id="speakers" aria-labelledby="t-speakers" hidden>
+    <h2>Invited speakers</h2>
+    <div class="grid" id="spgrid"></div>
+  </div>
+
+  <div role="tabpanel" id="organisers" aria-labelledby="t-organisers" hidden>
+    <h2>Organisers</h2>
+    <div class="grid" id="orggrid"></div>
+  </div>
+
+  <div role="tabpanel" id="participants" aria-labelledby="t-participants" hidden>
+    <h2>Participants</h2>
+    <div class="soon"><b>To be updated soon</b>The list of participants will appear here after registration closes.</div>
+  </div>
+
+  <div role="tabpanel" id="register" aria-labelledby="t-register" hidden>
+    <h2>Registration</h2>
+    <p>Faculty members and researchers who wish to attend are invited to register using the link below.</p>
+    <p><a class="btn p" id="regbtn" href="#register" data-reg>Open the registration form</a></p>
+    <p class="note" id="regnote" role="status"></p>
+  </div>
+</div>
+
+<footer><div class="wrap">Conference on Algebraic K-Theory and Commutative Algebra · Department of Mathematics, Cochin University of Science and Technology, Kochi · 22–23 January 2027</div></footer>
+
+<script>
+(function(){
+  /* ===== Edit these values ===== */
+  var REGISTRATION_URL = "";            // paste the registration form link here, e.g. "https://forms.gle/..."
+  var LOGO_SRC = "anrf-logo.png";       // path or URL of the official ANRF logo (or a data: URI)
+  var START = new Date("2027-01-22T09:00:00+05:30");
+  var SPEAKERS = [
+    ["Prof. J. K. Verma","IIT Gandhinagar"],
+    ["Prof. Neena Gupta","ISI Kolkata"],
+    ["Prof. A. J. Parameswaran","Kerala School of Mathematics, Calicut"],
+    ["Prof. Amartya Kumar Dutta","ISI Kolkata"],
+    ["Dr. Sarang Sane","IIT Madras"],
+    ["Dr. Sudhir Ghorpade","IIT Bombay"]
+  ];
+  var ORGANISERS = [
+    ["Department of Mathematics","Cochin University of Science and Technology, Kochi","Host institution"],
+    ["Organising committee","Names to be announced","Convenors"]
+  ];
+  /* ============================= */
+
+  var $=function(s){return document.querySelector(s)};
+  function initials(n){return n.replace(/^(Prof\.|Dr\.)\s*/,"").split(/\s+/).filter(function(w){return /^[A-Z]/.test(w)}).map(function(w){return w[0]}).slice(0,2).join("");}
+  function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+
+  $("#spgrid").innerHTML=SPEAKERS.map(function(s){
+    return '<article class="sp"><div class="av" aria-hidden="true">'+initials(s[0])+'</div><div><h3>'+esc(s[0])+'</h3><p>'+esc(s[1])+'</p><p class="tt">Talk title to be announced</p></div></article>';
+  }).join("");
+  $("#orggrid").innerHTML=ORGANISERS.map(function(o){
+    return '<article class="sp"><div class="av" aria-hidden="true">'+initials(o[0])+'</div><div><h3>'+esc(o[0])+'</h3><p>'+esc(o[1])+'</p><p class="tt">'+esc(o[2])+'</p></div></article>';
+  }).join("");
+
+  /* Tabs */
+  var tabs=[].slice.call(document.querySelectorAll("[role=tab]"));
+  function show(id,focus){
+    tabs.forEach(function(t){
+      var on=t.getAttribute("aria-controls")===id;
+      t.setAttribute("aria-selected",on); t.tabIndex=on?0:-1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden=!on;
+      if(on&&focus)t.focus();
+    });
+    if(history.replaceState)history.replaceState(null,"","#"+id);
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener("click",function(){show(t.getAttribute("aria-controls"))});
+    t.addEventListener("keydown",function(e){
+      var d={ArrowRight:1,ArrowLeft:-1}[e.key];
+      if(e.key==="Home")d=-i; if(e.key==="End")d=tabs.length-1-i;
+      if(d===undefined)return; e.preventDefault();
+      show(tabs[(i+d+tabs.length)%tabs.length].getAttribute("aria-controls"),true);
+    });
+  });
+  document.querySelectorAll("[data-tab]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();show(a.dataset.tab);$(".tabs").scrollIntoView()})});
+  var h=location.hash.slice(1); if(h&&document.getElementById(h)&&document.getElementById(h).getAttribute("role")==="tabpanel")show(h);
+
+  /* Registration links */
+  document.querySelectorAll("[data-reg]").forEach(function(a){
+    if(REGISTRATION_URL){a.href=REGISTRATION_URL;a.target="_blank";a.rel="noopener";}
+    else a.addEventListener("click",function(e){e.preventDefault();show("register");$(".tabs").scrollIntoView();});
+  });
+  $("#regnote").textContent=REGISTRATION_URL?"":"The registration link will be added here shortly.";
+
+  /* ANRF logo with text fallback */
+  var img=$("#logoimg");
+  img.onerror=function(){
+    $("#logo").innerHTML='<div class="badge"><b>ANRF</b><span>Anusandhan National Research Foundation</span></div>';
+  };
+  img.src=LOGO_SRC;
+
+  /* Countdown */
+  var cd=$("#cd");
+  function tick(){
+    var ms=START-new Date();
+    if(ms<=0){cd.innerHTML='<div style="min-width:0;padding:8px 14px"><b style="font-size:1.1rem">The conference has begun</b></div>';return;}
+    var d=Math.floor(ms/864e5),hr=Math.floor(ms%864e5/36e5),mn=Math.floor(ms%36e5/6e4);
+    cd.innerHTML=[[d,"days"],[hr,"hours"],[mn,"minutes"]].map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join("");
+  }
+  tick(); setInterval(tick,30000);
+
+  /* Theme */
+  var root=document.documentElement,tb=$("#theme"),mq=matchMedia("(prefers-color-scheme: dark)");
+  function dark(){var t=root.getAttribute("data-theme");return t?t==="dark":mq.matches}
+  function lab(){tb.textContent=dark()?"Light mode":"Dark mode"}
+  tb.onclick=function(){root.setAttribute("data-theme",dark()?"light":"dark");lab()}; lab();
+})();
+</script>
+</body>
+</html>
